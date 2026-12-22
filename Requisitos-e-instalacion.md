@@ -40,9 +40,14 @@ en la plataforma. Los recursos gratuitos y aceleradores no están garantizados.
 El almacenamiento puede ser temporal: descarga los proyectos exportados antes
 de cerrar la sesión.
 
-La instalación de un LLM es opcional, consume varios GB adicionales y puede
-ser lenta en CPU. Un runtime con GPU no asegura por sí solo que el LLM use GPU;
-depende del runtime del modelo.
+El LLM es opcional. Para usarlo localmente, reserva al menos unos 5 GB para el
+modelo predeterminado y más espacio para Ollama, caché y otros modelos. El
+modelo `qwen2.5:7b` ocupa aproximadamente 4,7 GB descargado. La RAM y la VRAM
+necesarias dependen del modelo y de su cuantización; 16 GB de RAM es una
+referencia más cómoda para usar un 7B en CPU, aunque el Studio intenta permitir
+cargas con poca RAM. En CPU puede tardar varios minutos por descripción. Una
+GPU no es obligatoria y solo se usa si Ollama, sus controladores y el modelo la
+admiten.
 
 ## Instalación en Windows
 
@@ -120,6 +125,82 @@ editor y compilador funcionan en CPU.
 
 En algunas distribuciones el ejecutable `python3.12` está separado del paquete
 `python3`; confirma que el instalador pueda encontrar la versión requerida.
+
+## Preparar el LLM para convertir descripciones en tags
+
+El Studio no incluye los pesos de un LLM. La función **Describir** puede usar
+un modelo local mediante Ollama o un endpoint compatible con OpenAI; sin
+configurarlo, el analizador local determinista sigue disponible y no necesita
+descargar un modelo. El proveedor/modelo debe aceptar solicitudes de chat y
+devolver la respuesta estructurada en JSON que solicita el Studio. El LLM ayuda
+a convertir texto libre en campos y tags, pero sus resultados deben revisarse.
+
+### Requisitos del LLM local
+
+- Conexión a Internet para descargar Ollama y el modelo la primera vez.
+- Espacio libre para el runtime y el modelo; `qwen2.5:7b` requiere cerca de
+  **4,7 GB** solo para los pesos.
+- Memoria suficiente para el modelo elegido. Un 7B puede funcionar en CPU,
+  pero será lento; más RAM mejora la comodidad y la velocidad. Aceleración por
+  GPU es opcional y depende del hardware/runtime de Ollama.
+- Para un proveedor remoto, una cuenta, endpoint compatible y, si el proveedor
+  la exige, una clave API. La descripción se envía al proveedor al solicitar
+  generar con LLM; revisa su política de privacidad. Configura la URL completa
+  `/v1/chat/completions`, el nombre exacto del modelo y la clave en **Ajustes →
+  Motor descripción → prompt**.
+
+### Windows y macOS con Ollama
+
+1. Instala Ollama desde [ollama.com](https://ollama.com/) y deja su aplicación
+   o servicio iniciado.
+2. Descarga el modelo desde una terminal:
+
+   ```bash
+   ollama pull qwen2.5:7b
+   ```
+
+3. En SD Prompter Studio abre **Ajustes → Motor descripción → prompt** y
+   configura:
+   - **Endpoint:** `http://127.0.0.1:11434/api/chat`
+   - **Modelo:** `qwen2.5:7b`
+4. Guarda los ajustes y prueba **Describir**. Si ya tienes Ollama ejecutándose
+   como aplicación/servicio, no inicies una segunda instancia con `ollama serve`.
+
+Puedes elegir otro modelo de chat compatible con Ollama; cambia el nombre en
+los ajustes y descarga ese modelo con `ollama pull nombre-del-modelo`.
+
+### Linux
+
+Con el Studio instalado, el comando siguiente prepara Ollama portable, inicia
+el servicio, descarga el modelo y configura el endpoint:
+
+```bash
+.venv/bin/python manage.py studio_llm --prepare --model qwen2.5:7b
+```
+
+La instalación portable está disponible en Linux y se guarda dentro de
+`DATA_DIR`; no requiere `sudo`, `apt-get` ni `systemd`. Para revisar el estado:
+
+```bash
+.venv/bin/python manage.py studio_llm --status
+```
+
+El servidor local escucha en `127.0.0.1:11434`; no lo expongas a Internet. Para
+otros modelos, usa `--model nombre-del-modelo`.
+
+### Cuadernos en Colab, Kaggle y Lightning.ai
+
+Ejecuta la celda/formulario **LLM local en la nube** después de instalar el
+Studio. De forma predeterminada prepara Ollama y `qwen2.5:7b`, y guarda los
+ajustes del endpoint automáticamente. Esta instalación del runtime se realiza
+en Linux dentro de `DATA_DIR`; consume varios GB y necesita Internet. El modelo
+puede tener que descargarse otra vez cuando el almacenamiento de Colab o
+Kaggle se reinicie. Una GPU asignada al cuaderno no garantiza aceleración del
+LLM; depende de Ollama y del runtime de esa sesión.
+
+Si omites la celda, puedes configurar un endpoint remoto o usar el analizador
+local. El servicio Ollama local se mantiene en `127.0.0.1:11434` y no se
+publica por los túneles del cuaderno.
 
 ## Actualizar
 
