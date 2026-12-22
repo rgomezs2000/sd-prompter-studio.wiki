@@ -225,6 +225,7 @@ significa que todas las funciones relacionadas estén instaladas o activas.
 | **Linux** | Familia de sistemas operativos tipo Unix; distintas distribuciones empaquetan herramientas y dependencias de maneras diferentes. |
 | **NVIDIA** | Empresa que fabrica, entre otros productos, GPUs GeForce/RTX y el ecosistema CUDA. Tener una GPU NVIDIA no garantiza que cada herramienta la use: hace falta soporte de software y controladores compatibles. |
 | **AMD** | Empresa que fabrica CPUs y GPUs Radeon. ROCm, DirectML y Ryzen AI son tecnologías distintas, con compatibilidad según hardware, sistema y aplicación. |
+| **Intel** | Empresa que fabrica CPUs, gráficos integrados, GPUs Arc y algunos procesadores con NPU. La aceleración puede depender de tecnologías como OpenVINO o XPU, además del hardware, los controladores y el soporte de cada aplicación. |
 | **Git** | Sistema de control de versiones distribuido. Permite registrar cambios y colaborar con repositorios; GitHub aloja repositorios, pero no es Git. |
 | **SVN / Subversion** | Sistema de control de versiones centralizado. Sus repositorios y comandos no son intercambiables con Git. |
 | **Mercurial / Hg** | Sistema de control de versiones distribuido, parecido en propósito a Git pero con comandos y formato propios. |
