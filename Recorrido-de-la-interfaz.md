@@ -59,5 +59,5 @@ salida final.
 4. Compila y corrige avisos.
 5. Copia o exporta.
 
-Consulta [[Proyectos-y-editor|Proyectos y editor]], [[Prompts-y-compilacion|Prompts y compilación]] y
-[[Preguntas-frecuentes|Preguntas frecuentes]] para detalles.
+Consulta [[Proyectos y editor|Proyectos-y-editor]], [[Prompts y compilación|Prompts-y-compilacion]] y
+[[Preguntas frecuentes|Preguntas-frecuentes]] para detalles.

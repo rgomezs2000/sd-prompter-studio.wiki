@@ -59,5 +59,5 @@ Comprueba la licencia, modelo card, restricciones de uso y requisitos de
 atribución de cada asset. El catálogo del Studio no concede derechos sobre
 archivos que obtienes de terceros.
 
-Ver también [[Proyectos-y-editor|Proyectos y editor]], [[Importar-convertir-y-exportar|Importar, convertir y exportar]] y
-[[Ajustes-privacidad-y-seguridad|Ajustes, privacidad y seguridad]].
+Ver también [[Proyectos y editor|Proyectos-y-editor]], [[Importar, convertir y exportar|Importar-convertir-y-exportar]] y
+[[Ajustes, privacidad y seguridad|Ajustes-privacidad-y-seguridad]].

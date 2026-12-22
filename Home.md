@@ -12,23 +12,23 @@ la carpeta [`docs/`](https://github.com/rgomezs2000/sd-prompter-studio/tree/main
 
 ## Empezar
 
-- [[Primeros-pasos|Primeros pasos]]
-- [[Recorrido-de-la-interfaz|Recorrido de la interfaz]]
-- [[Proyectos-y-editor|Proyectos y editor]]
-- [[Preguntas-frecuentes|Preguntas frecuentes]]
+- [[Primeros pasos|Primeros-pasos]]
+- [[Recorrido de la interfaz|Recorrido-de-la-interfaz]]
+- [[Proyectos y editor|Proyectos-y-editor]]
+- [[Preguntas frecuentes|Preguntas-frecuentes]]
 
 ## Guías funcionales
 
-- [[Personajes-y-escena|Personajes y escena]]
-- [[Prompts-y-compilacion|Prompts y compilación]]
-- [[Silueta-y-regiones|Silueta y regiones]]
-- [[Banco-de-tags-y-atributos|Banco de tags y atributos]]
-- [[Describir-con-texto-y-adjuntos|Describir con texto y adjuntos]]
-- [[Importar-convertir-y-exportar|Importar, convertir y exportar]]
-- [[Hub-y-assets|Hub y assets]]
-- [[Referencia-y-diagnostico|Referencia y diagnóstico]]
-- [[Paginas-de-comic-y-manga|Páginas de cómic y manga]]
-- [[Ajustes-privacidad-y-seguridad|Ajustes, privacidad y seguridad]]
+- [[Personajes y escena|Personajes-y-escena]]
+- [[Prompts y compilación|Prompts-y-compilacion]]
+- [[Silueta y regiones|Silueta-y-regiones]]
+- [[Banco de tags y atributos|Banco-de-tags-y-atributos]]
+- [[Describir con texto y adjuntos|Describir-con-texto-y-adjuntos]]
+- [[Importar, convertir y exportar|Importar-convertir-y-exportar]]
+- [[Hub y assets|Hub-y-assets]]
+- [[Referencia y diagnóstico|Referencia-y-diagnostico]]
+- [[Páginas de cómic y manga|Paginas-de-comic-y-manga]]
+- [[Ajustes, privacidad y seguridad|Ajustes-privacidad-y-seguridad]]
 - [[Glosario|Glosario]]
 
 ## Recorrido corto

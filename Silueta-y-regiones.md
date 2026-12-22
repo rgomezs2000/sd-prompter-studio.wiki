@@ -50,4 +50,4 @@ otra esperando que lo interprete.
 - Conserva el plan neutral para futuras conversiones.
 - Si el backend no admite una opción, ajústala en la herramienta de destino.
 
-Ver también [[Prompts-y-compilacion|Prompts y compilación]] y [[Importar-convertir-y-exportar|Importar, convertir y exportar]].
+Ver también [[Prompts y compilación|Prompts-y-compilacion]] y [[Importar, convertir y exportar|Importar-convertir-y-exportar]].

@@ -55,5 +55,5 @@ pose, manos, anatomía, VLM y transcripción pueden requerir memoria, descargas,
 acelerador o credenciales. Comprueba el estado mostrado y los requisitos de
 [despliegue](https://github.com/rgomezs2000/sd-prompter-studio/blob/main/docs/DEPLOYMENT.md).
 
-Ver también [[Describir-con-texto-y-adjuntos|Describir con texto y adjuntos]] y
-[[Ajustes-privacidad-y-seguridad|Ajustes, privacidad y seguridad]].
+Ver también [[Describir con texto y adjuntos|Describir-con-texto-y-adjuntos]] y
+[[Ajustes, privacidad y seguridad|Ajustes-privacidad-y-seguridad]].

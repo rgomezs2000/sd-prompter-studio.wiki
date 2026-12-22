@@ -63,5 +63,5 @@ compatibles; no inicia una generación de imagen.
 - **Prompt repetido:** revisa los duplicados del texto importado y los tags
   emitidos por varios campos.
 
-Ver también [[Prompts-y-compilacion|Prompts y compilación]], [[Silueta-y-regiones|Silueta y regiones]] y
-[[Paginas-de-comic-y-manga|Páginas de cómic y manga]].
+Ver también [[Prompts y compilación|Prompts-y-compilacion]], [[Silueta y regiones|Silueta-y-regiones]] y
+[[Páginas de cómic y manga|Paginas-de-comic-y-manga]].

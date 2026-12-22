@@ -52,4 +52,4 @@ del servicio y las condiciones de cada fuente.
 - Recuerda que encontrar un tag no implica que todos los checkpoints lo
   comprendan.
 
-Ver también [[Personajes-y-escena|Personajes y escena]] y [[Ajustes-privacidad-y-seguridad|Ajustes, privacidad y seguridad]].
+Ver también [[Personajes y escena|Personajes-y-escena]] y [[Ajustes, privacidad y seguridad|Ajustes-privacidad-y-seguridad]].

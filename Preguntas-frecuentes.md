@@ -74,8 +74,8 @@ transforma. Compila y revisa los bloques antes de exportar.
 
 ## ¿Dónde encuentro más información?
 
-- [[Primeros-pasos|Primeros pasos]]
-- [[Prompts-y-compilacion|Prompts y compilación]]
-- [[Describir-con-texto-y-adjuntos|Describir con texto y adjuntos]]
-- [[Importar-convertir-y-exportar|Importar, convertir y exportar]]
+- [[Primeros pasos|Primeros-pasos]]
+- [[Prompts y compilación|Prompts-y-compilacion]]
+- [[Describir con texto y adjuntos|Describir-con-texto-y-adjuntos]]
+- [[Importar, convertir y exportar|Importar-convertir-y-exportar]]
 - [README y documentación técnica](https://github.com/rgomezs2000/sd-prompter-studio)

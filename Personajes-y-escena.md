@@ -60,7 +60,7 @@ escríbelo expresamente y revisa el resultado.
 
 El proyecto distingue contenido seguro y NSFW. Algunas opciones adultas solo
 se muestran cuando se cumplen las confirmaciones de acceso y configuración.
-Lee [[Ajustes-privacidad-y-seguridad|Ajustes, privacidad y seguridad]] antes de trabajar con contenido adulto.
+Lee [[Ajustes, privacidad y seguridad|Ajustes-privacidad-y-seguridad]] antes de trabajar con contenido adulto.
 
 ## Buenas prácticas
 
@@ -69,5 +69,5 @@ Lee [[Ajustes-privacidad-y-seguridad|Ajustes, privacidad y seguridad]] antes de 
 - Revisa los duplicados después de pegar o importar tags.
 - Compila para confirmar que la salida refleja tus selecciones.
 
-Ver también [[Banco-de-tags-y-atributos|Banco de tags y atributos]], [[Prompts-y-compilacion|Prompts y compilación]] y
-[[Silueta-y-regiones|Silueta y regiones]].
+Ver también [[Banco de tags y atributos|Banco-de-tags-y-atributos]], [[Prompts y compilación|Prompts-y-compilacion]] y
+[[Silueta y regiones|Silueta-y-regiones]].

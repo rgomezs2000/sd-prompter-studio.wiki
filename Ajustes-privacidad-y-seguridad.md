@@ -64,5 +64,5 @@ El usuario es responsable de respetar licencias, privacidad, derechos de autor
 y términos de uso de los modelos, imágenes, prompts y archivos que incorpora.
 La licencia del Studio no se extiende automáticamente a esos materiales.
 
-Ver también [[Hub-y-assets|Hub y assets]], [[Referencia-y-diagnostico|Referencia y diagnóstico]] y la
+Ver también [[Hub y assets|Hub-y-assets]], [[Referencia y diagnóstico|Referencia-y-diagnostico]] y la
 [licencia del proyecto](https://github.com/rgomezs2000/sd-prompter-studio/blob/main/NOTICE.md).

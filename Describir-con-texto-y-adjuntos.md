@@ -66,6 +66,6 @@ caído o una página de “no hay interface” no es una respuesta válida del m
 
 El modo NSFW puede exigir confirmación de edad y otros controles. El Studio
 bloquea contenido sexual con personajes menores, edad desconocida o presentación
-infantil. Consulta [[Ajustes-privacidad-y-seguridad|Ajustes, privacidad y seguridad]].
+infantil. Consulta [[Ajustes, privacidad y seguridad|Ajustes-privacidad-y-seguridad]].
 
-Ver también [[Proyectos-y-editor|Proyectos y editor]] y [[Preguntas-frecuentes|Preguntas frecuentes]].
+Ver también [[Proyectos y editor|Proyectos-y-editor]] y [[Preguntas frecuentes|Preguntas-frecuentes]].

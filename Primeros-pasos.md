@@ -31,13 +31,13 @@ sesión.
 
 ## 4. Elegir el camino adecuado
 
-- **Quiero construir el prompt manualmente:** usa [[Proyectos-y-editor|Proyectos y editor]] y
-  [[Personajes-y-escena|Personajes y escena]].
-- **Tengo una descripción escrita:** usa [[Describir-con-texto-y-adjuntos|Describir con texto y adjuntos]].
+- **Quiero construir el prompt manualmente:** usa [[Proyectos y editor|Proyectos-y-editor]] y
+  [[Personajes y escena|Personajes-y-escena]].
+- **Tengo una descripción escrita:** usa [[Describir con texto y adjuntos|Describir-con-texto-y-adjuntos]].
 - **Tengo un prompt o una imagen generada:** usa
-  [[Importar-convertir-y-exportar|Importar, convertir y exportar]].
-- **Quiero buscar modelos u otros archivos:** consulta [[Hub-y-assets|Hub y assets]].
-- **Quiero analizar una imagen:** consulta [[Referencia-y-diagnostico|Referencia y diagnóstico]].
+  [[Importar, convertir y exportar|Importar-convertir-y-exportar]].
+- **Quiero buscar modelos u otros archivos:** consulta [[Hub y assets|Hub-y-assets]].
+- **Quiero analizar una imagen:** consulta [[Referencia y diagnóstico|Referencia-y-diagnostico]].
 
 ## 5. Qué revisar antes de usarlo
 
@@ -51,6 +51,6 @@ sesión.
 
 ## Más ayuda
 
-- [[Recorrido-de-la-interfaz|Recorrido de la interfaz]]
-- [[Prompts-y-compilacion|Prompts y compilación]]
-- [[Preguntas-frecuentes|Preguntas frecuentes]]
+- [[Recorrido de la interfaz|Recorrido-de-la-interfaz]]
+- [[Prompts y compilación|Prompts-y-compilacion]]
+- [[Preguntas frecuentes|Preguntas-frecuentes]]

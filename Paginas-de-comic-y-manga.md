@@ -43,5 +43,5 @@ El paquete puede incluir el plan de páginas, prompts de panel y wireframes.
 Comprueba el manifest: la presencia del plan o un wireframe no significa que se
 haya generado una imagen final.
 
-Ver también [[Prompts-y-compilacion|Prompts y compilación]], [[Silueta-y-regiones|Silueta y regiones]] y
-[[Importar-convertir-y-exportar|Importar, convertir y exportar]].
+Ver también [[Prompts y compilación|Prompts-y-compilacion]], [[Silueta y regiones|Silueta-y-regiones]] y
+[[Importar, convertir y exportar|Importar-convertir-y-exportar]].

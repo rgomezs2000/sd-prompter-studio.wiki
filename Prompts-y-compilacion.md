@@ -67,4 +67,4 @@ y destino seleccionados. Lee el diff: etiquetas que se agregaron, quitaron,
 normalizaron o no pudieron conservarse. La conversión facilita el traslado,
 pero no garantiza equivalencia visual.
 
-Ver también [[Importar-convertir-y-exportar|Importar, convertir y exportar]] y [[Preguntas-frecuentes|Preguntas frecuentes]].
+Ver también [[Importar, convertir y exportar|Importar-convertir-y-exportar]] y [[Preguntas frecuentes|Preguntas-frecuentes]].

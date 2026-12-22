@@ -68,5 +68,5 @@ remoto y puede desaparecer al reiniciarlo.
 4. Añade atributos y ajustes de receta necesarios.
 5. Compila, revisa y guarda.
 
-Ver también [[Personajes-y-escena|Personajes y escena]], [[Silueta-y-regiones|Silueta y regiones]],
-[[Prompts-y-compilacion|Prompts y compilación]] y [[Importar-convertir-y-exportar|Importar, convertir y exportar]].
+Ver también [[Personajes y escena|Personajes-y-escena]], [[Silueta y regiones|Silueta-y-regiones]],
+[[Prompts y compilación|Prompts-y-compilacion]] y [[Importar, convertir y exportar|Importar-convertir-y-exportar]].

@@ -23,6 +23,6 @@
 
 ## Ver también
 
-- [[Prompts-y-compilacion|Prompts y compilación]]
-- [[Silueta-y-regiones|Silueta y regiones]]
-- [[Hub-y-assets|Hub y assets]]
+- [[Prompts y compilación|Prompts-y-compilacion]]
+- [[Silueta y regiones|Silueta-y-regiones]]
+- [[Hub y assets|Hub-y-assets]]
