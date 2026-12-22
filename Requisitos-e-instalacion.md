@@ -249,9 +249,9 @@ detallados están en
 
 Abre el cuaderno para tu plataforma y ejecuta sus celdas en orden:
 
-- [![Open in Colab](open-in-colab.svg)](https://github.com/rgomezs2000/sd-prompter-studio/blob/main/notebooks/colab.ipynb)
-- [![Open in Kaggle](open-in-kaggle.svg)](https://github.com/rgomezs2000/sd-prompter-studio/blob/main/notebooks/kaggle.ipynb)
-- [![Open in Lightning AI](open-in-lightning.svg)](https://github.com/rgomezs2000/sd-prompter-studio/blob/main/notebooks/lightning.ipynb)
+- [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/rgomezs2000/sd-prompter-studio/blob/main/notebooks/colab.ipynb)
+- [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://github.com/rgomezs2000/sd-prompter-studio/blob/main/notebooks/kaggle.ipynb)
+- [![Open in Lightning Studio](https://pl-bolts-doc-images.s3.us-east-2.amazonaws.com/app-2/studio-badge.svg)](https://github.com/rgomezs2000/sd-prompter-studio/blob/main/notebooks/lightning.ipynb)
 
 Las celdas de instalación y configuración muestran formularios. En general:
 
