@@ -1,6 +1,7 @@
 ## SD Prompter Studio
 
 - [[Inicio|Home]]
+- [[Requisitos e instalación|Requisitos-e-instalacion]]
 - [[Primeros pasos|Primeros-pasos]]
 - [[Recorrido de la interfaz|Recorrido-de-la-interfaz]]
 - [[Proyectos y editor|Proyectos-y-editor]]

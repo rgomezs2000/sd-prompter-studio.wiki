@@ -12,6 +12,7 @@ la carpeta [`docs/`](https://github.com/rgomezs2000/sd-prompter-studio/tree/main
 
 ## Empezar
 
+- [[Requisitos e instalación|Requisitos-e-instalacion]]
 - [[Primeros pasos|Primeros-pasos]]
 - [[Recorrido de la interfaz|Recorrido-de-la-interfaz]]
 - [[Proyectos y editor|Proyectos-y-editor]]

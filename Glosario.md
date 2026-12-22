@@ -210,6 +210,104 @@ significa que todas las funciones relacionadas estén instaladas o activas.
 | **Licencia** | Condiciones legales que determinan cómo puede usarse, modificarse o redistribuirse una obra. Cada modelo o asset puede tener una licencia distinta. |
 | **Unlicense** | Licencia/dedicación de dominio público usada para el material original cubierto por el repositorio. No cubre automáticamente modelos, dependencias o contenido de terceros. |
 
+## Interfaz, sistemas y control de versiones
+
+| Término | Significado |
+| --- | --- |
+| **Frontend** | Parte de una aplicación con la que interactúa la persona: páginas, controles, formularios y presentación visual. |
+| **Backend** | Parte que procesa solicitudes, aplica reglas y devuelve datos. En el Studio se ejecuta en el servidor local o en el runtime del cuaderno. |
+| **Encoder** | Componente que transforma una entrada en una representación numérica que otro modelo puede procesar. En difusión, un text encoder convierte el prompt en embeddings; el uso exacto depende de la arquitectura. |
+| **Interfaz de usuario (UI)** | Controles y presentación que permiten usar una aplicación. |
+| **API** | Interfaz definida para que programas intercambien solicitudes y respuestas. |
+| **Localhost** | Nombre que normalmente apunta al propio equipo (`127.0.0.1` o `::1`). Un servicio ligado solo a localhost no queda accesible directamente desde otros equipos. |
+| **Windows** | Sistema operativo de Microsoft para computadoras personales. El Studio ofrece lanzadores `.bat`. |
+| **macOS** | Sistema operativo de Apple para computadoras Mac. «Macintosh» o «Mac» identifica la familia de equipos; no es el nombre actual del sistema operativo. |
+| **Linux** | Familia de sistemas operativos tipo Unix; distintas distribuciones empaquetan herramientas y dependencias de maneras diferentes. |
+| **NVIDIA** | Empresa que fabrica, entre otros productos, GPUs GeForce/RTX y el ecosistema CUDA. Tener una GPU NVIDIA no garantiza que cada herramienta la use: hace falta soporte de software y controladores compatibles. |
+| **AMD** | Empresa que fabrica CPUs y GPUs Radeon. ROCm, DirectML y Ryzen AI son tecnologías distintas, con compatibilidad según hardware, sistema y aplicación. |
+| **Git** | Sistema de control de versiones distribuido. Permite registrar cambios y colaborar con repositorios; GitHub aloja repositorios, pero no es Git. |
+| **SVN / Subversion** | Sistema de control de versiones centralizado. Sus repositorios y comandos no son intercambiables con Git. |
+| **Mercurial / Hg** | Sistema de control de versiones distribuido, parecido en propósito a Git pero con comandos y formato propios. |
+| **Red social** | Servicio en línea para compartir contenido e interactuar con otras personas. Las reglas de publicación, privacidad y licencias dependen de cada plataforma. |
+| **Repositorio** | Colección de archivos y su historial de cambios administrados por un sistema de control de versiones. |
+| **Commit** | Registro identificado de un conjunto de cambios en Git u otro sistema; no equivale por sí mismo a una publicación o copia de seguridad. |
+
+## Hardware y almacenamiento
+
+| Término | Significado |
+| --- | --- |
+| **HDD** | *Hard Disk Drive*: unidad de disco duro con platos magnéticos y partes móviles. Suele ofrecer gran capacidad a menor precio, pero es más lenta y sensible a golpes que un SSD. |
+| **SSD** | *Solid-State Drive*: unidad de estado sólido sin partes móviles. Suele ser más rápida que un HDD y acelera cargas, instalaciones y acceso a modelos. |
+| **RAM** | Memoria de trabajo usada mientras se ejecutan programas. No debe confundirse con el espacio del disco; los modelos cargados pueden consumir mucha RAM o VRAM. |
+| **VRAM** | Memoria dedicada de una GPU. El tamaño disponible limita qué modelos o resoluciones pueden procesarse en esa GPU. |
+| **CPU** | Procesador de propósito general. Puede ejecutar la interfaz y algunos analizadores, aunque el procesamiento de modelos grandes puede ser lento. |
+| **GPU** | Procesador con muchos núcleos paralelos, útil para cálculos de gráficos y aprendizaje automático cuando el software y el runtime lo admiten. |
+| **NPU** | Unidad especializada en operaciones de inteligencia artificial. Solo se usa cuando el modelo, proveedor de ejecución, controlador y dispositivo son compatibles. |
+| **TPU** | *Tensor Processing Unit*: acelerador de Google disponible en ciertos productos/runtime. No es sinónimo de GPU y requiere soporte específico. |
+| **Acelerador** | Hardware especializado que puede ejecutar determinadas operaciones más rápido o con menor consumo que la CPU. La disponibilidad real depende de los proveedores de ejecución. |
+| **Espacio efímero** | Almacenamiento que puede borrarse al terminar o reiniciar una sesión de nube. Exporta proyectos antes de perder el runtime. |
+
+## Prompts, intención y clasificación de contenido
+
+| Término | Significado |
+| --- | --- |
+| **SFW** | *Safe For Work*: etiqueta informal para contenido generalmente apropiado en contextos públicos o laborales. No es una clasificación legal universal ni garantiza que todo el mundo lo considere adecuado. |
+| **NSFW** | *Not Safe For Work*: etiqueta informal para contenido que puede no ser apropiado en algunos contextos. No tiene una definición única para todas las plataformas. |
+| **Prompt** | Instrucción textual que describe lo que se quiere generar o modificar. Su interpretación depende del modelo y del flujo de trabajo. |
+| **Prompt positivo** | Texto que indica rasgos, sujetos o elementos deseados en la imagen. |
+| **Prompt negativo** | Texto que indica rasgos que se busca reducir o evitar, si el modelo y el flujo de generación admiten esa función. |
+| **Tag / etiqueta** | Palabra o frase corta que representa una característica visual o conceptual. Puede ser una etiqueta de un vocabulario entrenado o texto libre; no son necesariamente equivalentes. |
+| **Artista (tag)** | Etiqueta que nombra a una persona creadora para evocar rasgos asociados a su obra. No garantiza una copia fiel ni sustituye permisos, atribución o revisión de políticas de uso. |
+| **Estilo** | Conjunto de decisiones visuales recurrentes, por ejemplo línea, color, forma, iluminación o composición. |
+| **Estilo artístico** | Cualidades que evocan una tradición o lenguaje visual, como acuarela, grabado o cómic. Un nombre de estilo puede referirse a obras protegidas; úsalo respetando derechos y condiciones aplicables. |
+| **Estilo no artístico** | Descriptor de técnica, medio, acabado o presentación que no nombra necesariamente una corriente artística: por ejemplo, fotografía, render 3D o boceto. |
+| **Calidad** | Descriptor subjetivo sobre acabado, detalle o limpieza. No constituye una garantía medible; ciertas palabras pueden no influir en todos los modelos. |
+| **Enfoque** | Grado de nitidez o desenfoque de una zona. No es lo mismo que la atención semántica del modelo ni que la composición. |
+| **Composición** | Organización y relación espacial de los elementos dentro del encuadre. |
+| **Concepto** | Idea abstracta o tema que orienta la imagen, como nostalgia, viaje o celebración. Puede necesitar elementos concretos para ser representable. |
+| **Atributo** | Propiedad descriptiva asociada a un sujeto u objeto, como color, material, tamaño o condición. |
+
+## Escena, ambiente y entorno
+
+| Término | Significado |
+| --- | --- |
+| **Escena** | Conjunto coordinado de sujetos, acciones, objetos, ambiente y encuadre que forma una imagen. |
+| **Ambiente** | Sensación o atmósfera de la escena, construida con iluminación, color, clima, espacio y otros elementos. |
+| **Entorno** | Lugar y condiciones que rodean a los sujetos: habitación, bosque, ciudad, clima, hora o paisaje. |
+| **Fondo** | Área detrás o alrededor del sujeto principal. Puede aportar contexto o quedar desenfocada. |
+| **Primer plano** | Parte de la imagen más cercana al observador o cámara. |
+| **Plano medio** | Encuadre que muestra una parte intermedia del sujeto; su extensión exacta depende del contexto visual. |
+| **Plano general** | Encuadre amplio que muestra al sujeto y una porción significativa de su entorno. |
+| **Iluminación** | Dirección, dureza, color e intensidad de la luz representada. |
+| **Perspectiva** | Forma de representar profundidad y relaciones espaciales desde un punto de vista. |
+| **Ángulo de cámara** | Dirección desde la que se observa la escena, como picado, contrapicado o a nivel de los ojos. |
+| **Paleta** | Conjunto de colores dominantes o seleccionados para una imagen. |
+| **Decoración / atrezo** | Objetos colocados en la escena para ambientar, caracterizar el lugar o aportar contexto. |
+| **Acción** | Actividad o movimiento que realiza un sujeto. Conviene especificar quién la realiza y con qué objeto para reducir ambigüedad. |
+| **Pose** | Configuración del cuerpo y postura del personaje, esté quieto o en movimiento. |
+| **Interacción** | Relación o acción entre dos o más sujetos u objetos dentro de la escena. |
+
+## Personajes, anatomía, ropa y expresión
+
+| Término | Significado |
+| --- | --- |
+| **Personaje** | Sujeto ficticio o representado que puede describirse mediante identidad, apariencia, vestuario, pose y contexto. |
+| **Identidad del personaje** | Rasgos que distinguen al personaje, como nombre, especie, rol, edad adulta declarada o características recurrentes. |
+| **Anatomía** | Estructura corporal representada. Las etiquetas anatómicas describen partes o proporciones, pero los modelos pueden interpretarlas de forma inexacta. |
+| **Anatomía facial** | Rasgos y proporciones del rostro, como ojos, nariz, boca, mandíbula y forma de la cara. |
+| **Anatomía corporal** | Partes, proporciones y estructura del cuerpo, como torso, extremidades, manos y pies. |
+| **Proporción** | Relación de tamaño entre partes del cuerpo u objetos. Puede describirse con términos generales, pero la interpretación depende del modelo. |
+| **Cabello** | Rasgos del pelo, como largo, corte, textura, peinado y color. |
+| **Expresión facial** | Señales visibles del rostro que comunican emoción o intención, como sonrisa, ceño fruncido o mirada sorprendida. |
+| **Expresión corporal** | Gestos y postura que comunican emoción, actitud o intención mediante el cuerpo. |
+| **Mirada** | Dirección y cualidad visual de los ojos, como mirar a cámara, hacia otro personaje o hacia un objeto. |
+| **Vestuario / ropa** | Prendas, accesorios y materiales que lleva un personaje. Especificar capas, colores y piezas puede ayudar a distinguirlas. |
+| **Accesorio** | Elemento complementario llevado o utilizado por un personaje, como gafas, sombrero, joyería o bolso. |
+| **Textura** | Cualidad visual de una superficie, como metal pulido, tela tejida o madera rugosa. |
+| **Especie** | Categoría biológica o fantástica del personaje; indicar rasgos visibles concretos puede reducir interpretaciones distintas. |
+| **Edad aparente** | Impresión visual de edad, que puede no coincidir con una edad real o declarada. Debe tratarse con cuidado en contenido adulto; el sistema aplica reglas de seguridad para evitar sexualizar menores o personajes ambiguos. |
+| **Relación entre personajes** | Vínculo o interacción que se quiere representar. Conviene describir acciones y posiciones visibles, no depender solo de una etiqueta abstracta. |
+
 ## Rutas para aprender más
 
 - [[Prompts y compilación|Prompts-y-compilacion]]
